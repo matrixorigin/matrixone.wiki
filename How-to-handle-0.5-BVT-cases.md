@@ -8,7 +8,7 @@ On Monday morning, please search github issues that is assigned to you, with tag
 
 4. After you have removed all tags of an issue from all bvt tests, VERIFY (grep -r) bvt is clean, THEN, reassign the issue to Su Dong, adding a comment to request him to close.   You cannot close bvt issue by yourself.
 
-5. Estimate if you can finish all your work by end of the week (7/1).  If you believe that is too much work, contact Jinhai or me.  We will try to rebalance work.
+5. Estimate if you can finish all your work by end of the week (7/1).  If you believe that is too much work, contact Jinhai or me.  We will try to rebalance work.  And between developers, it is OK to ask for and offer help.  Do NOT sign on too many works that you cannot finish on time.
 
 6. After you have finished all your bvt work, take a look at non bvt issues assigned to you in 0.5 milestone.   Fix those.   If any has been fixed by bvt work, resolve it as dup.  If it is not tracked by bvt, you must add unit test or a new bvt test to cover your fix.   You can close non bvt issues by yourself, ONLY IF you are sure the fix is complete and correct, and have a test case.
 
